@@ -111,11 +111,11 @@ header nav a:hover {
   color: #ffffff; 
   font-family: 'Poppins', sans-serif; 
   font-size: 18px;
-  transition: color 0.3s;/* 👈 Cambia este color */
+  transition: color 0.3s;
 }
 
 .user-actions a:hover {
-  color: #ff0000; /* 👈 Color cuando pasas el mouse encima */
+  color: #ff0000; 
 }
 
 

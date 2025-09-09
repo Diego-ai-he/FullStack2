@@ -139,8 +139,8 @@ main {
 
 
 .separador {
-    color: white;  /* Para que se vea sobre fondo negro */
-    margin: 0 10px; /* Espaciado a los lados */
+    color: white;  
+    margin: 0 10px;
 }
 
 .form-login button{

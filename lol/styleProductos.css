@@ -1,7 +1,4 @@
-/* CSS PARA PRODUCTOS*/
-/* CSS PARA PÁGINA DE PRODUCTOS - AGREGAR AL FINAL DE assets/main.css */
 
-/* Breadcrumb navigation */
 
 *{
     margin: 0;
@@ -87,7 +84,6 @@ header nav a:hover {
     border-radius: 5px;
 }
 
-/* Imagen placeholder con X */
 .producto-imagen-page {
     width: 100%;
     height: 150px;
@@ -100,7 +96,7 @@ header nav a:hover {
     justify-content: center;
 }
 
-/* Crear la X */
+
 .producto-imagen-page::before,
 .producto-imagen-page::after {
     content: '';
@@ -118,7 +114,7 @@ header nav a:hover {
     transform: rotate(-45deg);
 }
 
-/* Botón "Product Title" */
+/* Botón "titulo de producto" */
 .producto-titulo-btn {
     background-color: white;
     border: 1px solid #666;
@@ -135,7 +131,7 @@ header nav a:hover {
     background-color: #f0f0f0;
 }
 
-/* Texto "Attributes" */
+
 .producto-atributos-page {
     font-size: 12px;
     color: #666;
@@ -150,7 +146,7 @@ header nav a:hover {
     margin-bottom: 15px;
 }
 
-/* Botón "Add to cart" */
+/* Botón "añadir al carro" */
 .btn-add-cart {
     background-color: white;
     border: 1px solid #666;
